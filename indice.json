@@ -1,17 +1,4 @@
 {
   "schemaVersion": 1,
-  "entries": [
-    {
-      "appId": 367520,
-      "title": "Hollow Knight",
-      "displayTag": "hk-roadmap-2026-11-18-1",
-      "authorizedRevisions": [
-        {
-          "tag": "hk-roadmap-2026-11-18-1",
-          "asset": "hollow-knight-roadmap-367520.json",
-          "sha256": "512ce7e3d0af768b1b4dcaff1224fada5b6016abf8d9908050d0702b5ff9b2ad"
-        }
-      ]
-    }
-  ]
+  "entries": []
 }
